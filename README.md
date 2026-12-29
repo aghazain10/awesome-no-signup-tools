@@ -28,6 +28,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Audio Cutter Online](https://audiocutter.online/) - Cuts, trims, joins, and fades audio files and exports MP3, WAV, FLAC, OGG, M4A, and AIFF, no signup, runs entirely client-side in the browser.
 - [FreeToolHub](https://freetoolhub.org/) - Collection of 190+ free calculators and file utilities covering tax, finance, PDF and image work, no signup, runs client-side in the browser.
 - [BuildEstimate](https://buildestimate.xyz/) - Construction material calculators (concrete, brick, paint, tile, gravel) with bag counts and waste allowance in metric and imperial, no signup, calculations run client-side.
+-  [Free Ovulation Tracker](https://freeovulationtracker.com/) - Free ovulation and fertile window calculator that runs entirely in the browser, no sign-up and no data uploaded.
 
 ## DevTools
 
@@ -92,3 +93,4 @@ Tools that don't meet our criteria are tracked in [no-go-list.md](no-go-list.md)
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](LICENSE)
 
 To the extent possible under law, the contributors have waived all copyright and related rights to this work.
+[Free Ovulation Tracker](https://freeovulationtracker.com/) - Free ovulation and fertile window calculator that runs entirely in the browser, 
