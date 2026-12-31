@@ -69,6 +69,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 
 ## Converters
 
+- [LivePhotoPro](https://livephotopro.com/video-to-live-photo) - Converts a short video (up to 20s / 300MB) into an iPhone Live Photo entirely in the browser, no signup and no upload; conversion runs locally on your device.
 - [Squoosh](https://squoosh.app/) - Image compression and format conversion tool by Google, no signup, runs entirely client-side via WebAssembly.
 - [TinyPNG](https://tinypng.com/) - Compresses PNG, JPEG, and WebP images, no signup required (free tier: up to 20 images per batch, 5MB each).
 - [CloudConvert](https://cloudconvert.com/) - Converts between 200+ document, image, audio, video, and archive formats, no signup required (free tier: 25 conversion minutes per day).
